@@ -58,7 +58,7 @@ Yeni teknolojiler öğrenmeyi ve karmaşık problemleri çözmeyi seviyor; bu s�
 
 
 - **Seken Top Oyunu (C++)**  
-  📘 Öğrenci ödevi kapsamında geliştirilmiş C++ uygulaması, temel algoritma ve veri yapıları kullanımı içeriyor.  
+  📘 C++ ile geliştirilmiş basit bir 2D oyun. Top, ekrandaki alt çubukla temas ettiğinde sekerek oyuna devam eder; zemine temas ettiğinde oyun sona erer. Temel oyun döngüsü, çarpışma kontrolü ve koordinat          hesaplamaları uygulanmıştır.  
   🛠 C++  
   🔗[GitHub Repo](https://github.com/Beyzatkc/TopSektirmeOyunu)
  
