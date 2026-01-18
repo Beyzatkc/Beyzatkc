@@ -4,7 +4,7 @@
 
 ---
 # 👋 Merhaba, Ben Beyza!
-Yazılım Mühendisliği öğrencisiyim ve **Mobil Geliştirme**, **Backend Sistemleri** ile **Doğal Dil İşleme (NLP) ve Yapay Zeka** alanlarında projeler geliştiriyorum.  
+Yazılım Mühendisliği 3. sınıf öğrencisiyim ve **Mobil Geliştirme**, **Backend Sistemleri** ile **Doğal Dil İşleme (NLP) ve Yapay Zeka** alanlarında projeler geliştiriyorum.  
 Akademik çalışmalarım ve projelerim sayesinde **ölçeklenebilir, performanslı ve sürdürülebilir yazılım sistemleri** geliştirme konusunda pratik deneyim kazandım.
 
 Temiz ve okunabilir kod yazmaya, **modern tasarım desenlerini** ve doğru **sistem mimarilerini** uygulamaya önem veriyorum.  
