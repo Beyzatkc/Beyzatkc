@@ -3,11 +3,12 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Beyzatkc's%20GitHub&fontSize=40&fontAlign=50&fontAlignY=40&desc=Software%20Engineer&descAlign=50&descAlignY=55)
 
 ---
-
 # 👋 Merhaba, Ben Beyza!
-Motivasyonu yüksek bir Yazılım Mühendisliği öğrencisiyim ve **Mobil Geliştirme**, **Backend Sistemleri** ile **Doğal Dil İşleme (NLP) ve Yapay Zeka** alanlarına odaklandım. Projeler, stajlar ve kişisel girişimler sayesinde **ölçeklenebilir, performanslı ve sürdürülebilir yazılımlar** geliştirme konusunda pratik beceriler kazandım.
+Yazılım Mühendisliği öğrencisiyim ve **Mobil Geliştirme**, **Backend Sistemleri** ile **Doğal Dil İşleme (NLP) ve Yapay Zeka** alanlarında projeler geliştiriyorum.  
+Akademik çalışmalarım ve projelerim sayesinde **ölçeklenebilir, performanslı ve sürdürülebilir yazılım sistemleri** geliştirme konusunda pratik deneyim kazandım.
 
-Temiz ve verimli kod yazmayı, modern **tasarım desenlerini** ve **sistem mimarisini** uygulamayı seviyorum. Yeni teknolojiler öğrenmek ve zorlayıcı problemleri çözmek, teknik uzmanlığımı ve problem çözme yeteneğimi geliştirmeme yardımcı oluyor.
+Temiz ve okunabilir kod yazmaya, **modern tasarım desenlerini** ve doğru **sistem mimarilerini** uygulamaya önem veriyorum.  
+Yeni teknolojiler öğrenmeyi ve karmaşık problemleri çözmeyi seviyor; bu süreçte hem teknik yetkinliğimi hem de analitik düşünme becerimi sürekli geliştiriyorum.
 
 ---
 ## 🧪 Deneyimlerim
@@ -35,12 +36,12 @@ Temiz ve verimli kod yazmayı, modern **tasarım desenlerini** ve **sistem mimar
   🔗 [GitHub Repo](https://github.com/WhalEmo/CatMap)
 
 - **Vergitsin (Android App)**  
-  💰 Vergi hesaplama ve yönetim uygulaması, kullanıcı dostu arayüzle finansal işlemleri kolaylaştırır.  
+  💸 Arkadaşlar arası borç ve ödeme takibi yapmayı kolaylaştıran Android uygulaması.Kullanıcılar birbirlerine borç ekleyebilir, ödemeleri takip edebilir ve borç durumlarını anlık olarak görüntüleyebilir.
   🛠 Java, Firebase (Realtime Database & Authentication)  
   🔗 [GitHub Repo](https://github.com/Beyzatkc/VerGitsin)
 
 - **Monivo (Cross-Platform App)**  
-  🧠 Doğal dil işleme destekli finansal asistan uygulaması, kullanıcıların veri analizini kolaylaştırır.  
+  🧠 Doğal dil işleme destekli finansal asistan uygulaması, kullanıcıların kişisel finans analizini kolaylaştırır.  
   🛠 Flutter, Firebase, NLP (Natural Language Processing)  
   🔗 [GitHub Repo](https://github.com/Beyzatkc/Monivo)
 
@@ -50,19 +51,19 @@ Temiz ve verimli kod yazmayı, modern **tasarım desenlerini** ve **sistem mimar
   🔗 [GitHub Repo](https://github.com/Beyzatkc/MonivoDuyguAnaliz)
 
 - **StoryNest (Android App + Backend + Docker)**  
-  📖 Kullanıcıların içerik paylaşabildiği sosyal platform, backend ile veri yönetimi ve performans optimizasyonu sağlanıyor.  
+  📖 Kullanıcıların kısa hikayeler paylaşabildiği sosyal platform, backend ile veri yönetimi ve performans optimizasyonu sağlanıyor.  
   🛠 Kotlin (Frontend), Java & Spring Boot (Backend), Firebase  
-  🔗 [GitHub Repo](https://github.com/Beyzatkc/Beem_sunucu)
+  🔗[GitHub Repo](https://github.com/Beyzatkc/Beem_sunucu)
   🔗[GitHub Repo](https://github.com/WhalEmo/Storynest)
 
 
-- **SEKEN Top Ödevi (C++)**  
+- **Seken Top Oyunu (C++)**  
   📘 Öğrenci ödevi kapsamında geliştirilmiş C++ uygulaması, temel algoritma ve veri yapıları kullanımı içeriyor.  
   🛠 C++  
   🔗[GitHub Repo](https://github.com/Beyzatkc/TopSektirmeOyunu)
  
 
-- **Telefon Doğrulama Ödevi (Java + Docker)**  
+- **Telefon Doğrulama (Java + Docker)**  
   📲 Telefon doğrulama ve kullanıcı yönetimi uygulaması, backend ile veri güvenliği sağlanıyor ve Docker ile containerize edildi.  
   🛠 Java, Docker
   🔗[GitHub Repo](https://github.com/Beyzatkc/TelefonNumarasiDogrulamaKayit)  
